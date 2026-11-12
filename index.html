@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7efe8" />
+  <meta name="description" content="Ten little letters for ten little moments." />
+  <title>For Momiqvoyim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <section id="home" class="home-screen">
+      <div class="eyebrow"><span class="tiny-heart">♥</span> A LITTLE CORNER OF THE INTERNET</div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="flower flower-left">✿</div><div class="flower flower-right">✿</div>
+        <div class="envelope"><div class="envelope-flap"></div><div class="envelope-heart">♡</div></div>
+      </div>
+      <p class="pretitle">A collection of little notes</p>
+      <h1>For <em>Momiqvoyim</em></h1>
+      <p class="subtitle">Ten little letters. Ten little moments. All for you.</p>
+      <p class="intro">I left a few words here for you.<br>Open one whenever you need them.</p>
+      <div class="letter-list" id="letterList" aria-label="Choose a letter"></div>
+      <p class="closing-note">Made with a little thought of you <span>♡</span></p>
+    </section>
+
+    <section id="letterView" class="letter-screen hidden" aria-live="polite">
+      <button class="back-button" id="backButton" type="button">← <span>All letters</span></button>
+      <article class="letter-paper">
+        <div class="paper-top">A LITTLE NOTE FOR YOU</div>
+        <div class="paper-flower" aria-hidden="true">✿</div>
+        <p class="letter-kicker" id="letterKicker"></p>
+        <h2 id="letterTitle"></h2>
+        <div class="letter-copy" id="letterCopy"></div>
+        <div class="signature">With affection, <span>♡</span></div>
+      </article>
+      <div class="letter-navigation">
+        <button id="prevButton" type="button" class="nav-button">← Previous</button>
+        <span id="letterCounter"></span>
+        <button id="nextButton" type="button" class="nav-button">Next →</button>
+      </div>
+    </section>
+    <footer>Just a few words, saved here for you.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
